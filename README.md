@@ -1,5 +1,7 @@
 # SnapCard v4.1.0 – Beautify Screenshots & Auto-Blur
 
+> **Cài đặt 1-Click trên Microsoft Edge Add-ons:** [Install SnapCard on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/nediakbghmjfpfildmphookfngeghglb)
+
 Tiện ích mở rộng cho **Microsoft Edge** và **Google Chrome** (Manifest V3), biến ảnh chụp màn hình thành mockup studio chuẩn Xnapper chỉ trong 1 giây — **100% xử lý cục bộ trên trình duyệt**, không máy chủ, không theo dõi.
 
 ## Tính năng nổi bật / Key Features
@@ -9,7 +11,7 @@ Tiện ích mở rộng cho **Microsoft Edge** và **Google Chrome** (Manifest V
 - **So sánh Trước – Sau & Chú thích:** Split kéo trực tiếp trên ảnh, 2 cột, dạ quang, khoanh khung, mũi tên uốn cong, kính lúp 2x, đánh số 1-2-3.
 
 ## Cài đặt cho người dùng / Installation
-- **Microsoft Edge Add-ons / Chrome Web Store:** Cài 1-Click từ liên kết phát hành của tiện ích khi được duyệt.
+- **Microsoft Edge Add-ons (Khuyên dùng — 1-Click):** Mở [Microsoft Edge Add-ons – SnapCard](https://microsoftedge.microsoft.com/addons/detail/nediakbghmjfpfildmphookfngeghglb) → bấm **Get** → **Add extension**.
 - **Cài thủ công (Developer Mode):** Tải file release `.zip`, giải nén, mở `edge://extensions/` (hoặc `chrome://extensions/`), bật **Developer mode** và chọn **Load unpacked**.
 
 ## Chính sách quyền riêng tư / Privacy Policy
